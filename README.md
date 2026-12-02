@@ -1,5 +1,5 @@
 # cuFalcon
-This repository contains the artifact for our paper *"cuFalcon: An Adaptive Parallel GPU Implementation for High-Performance Falcon Acceleration"*.  
+This repository contains the artifact for our paper [cuFalcon: An Adaptive Parallel GPU Implementation for High-Performance Falcon Acceleration](https://ieeexplore.ieee.org/document/11443236) (IEEE TPDS, vol. 37, no. 5, pp. 1153-1167, May 2026).  
 
 This project contains CUDA-accelerated implementation of the Falcon post-quantum signature scheme. It includes two parameter sets:
 - `cuFalcon_512`: Falcon-512 implementation
